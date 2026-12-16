@@ -135,7 +135,7 @@ class QCGui(core.MapCO2core):
             'callback': self.validate_initial_span_cal_slider_value,
             'label_text': 'SC',
             'slider_min': 400,
-            'slider_max': 900,
+            'slider_max': 1400,
             'slider_step': 0.01,
             'border': True
         }

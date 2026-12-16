@@ -86,7 +86,7 @@ post_xco2_dry:
     units: umol / mol
     valid_range:
     - 0
-    - 1000
+    - 1500
   datatype: f8
   dimensions:
   - time
@@ -137,7 +137,7 @@ post_xco2_wet_v1:
     units: umol / mol
     valid_range:
     - 0
-    - 1000
+    - 1500
   datatype: f8
   dimensions:
   - time
@@ -178,7 +178,7 @@ post_xco2_wet_v2:
     units: umol / mol
     valid_range:
     - 0
-    - 1000
+    - 1500
   datatype: f8
   dimensions:
   - time
@@ -219,7 +219,7 @@ post_xco2_wet:
     units: umol / mol
     valid_range:
     - 0
-    - 1000
+    - 1500
   datatype: f8
   dimensions:
   - time
@@ -478,7 +478,7 @@ xco2_dry:
     units: umol / mol
     valid_range:
     - 0
-    - 1000
+    - 1500
   datatype: f8
   dimensions:
   - time
@@ -558,7 +558,7 @@ xco2_wet:
     units: umol / mol
     valid_range:
     - 0
-    - 1000
+    - 1500
   datatype: f8
   dimensions:
   - time
